@@ -1,6 +1,6 @@
 {
-  "model": "claude-fable-5-1",
-  "effortLevel": "high",
+  "model": "claude-sonnet-5-5",
+  "effortLevel": "medium",
   "permissions": {
     "allow": [
       "Bash(git status *)",
