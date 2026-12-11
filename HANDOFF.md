@@ -1997,3 +1997,15 @@ OFFEN
 - Impressum/Datenschutz sind am Handy 980 px breit (altes Tabellenlayout, nicht angefasst).
 - Wenig Text auf dem Impressum bleibt (Rechtstext).
 **Am Zug:** John — Vorschau ansehen, "passt" → Push/Merge/Deploy.
+
+### 2026-12-11 15:24 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+NACHTRAG Ahrefs-Audit 11.12. (ersetzt Zweig/Commits im Eintrag von 15:22)
+Zweig jetzt: fix/ahrefs-2026-12-11 · b6284c5 (alles außer Rechtsseiten) ·
+8e7e2a9 (Rechtsseiten samt Generator-Teil, sauber abwählbar).
+Seiten ohne ausgehende Links: Fanpage 3 → 0, www 2 → 0 (HTTP + HTTPS bzw.
+Adressvarianten der Startseite). VORBEHALT: die Links stehen in <noscript>.
+Wirkt nur, wenn Ahrefs noscript mitliest; prüfbar erst nach Deploy + Crawl.
+Das betrifft auch den einzigen Error bei www.
+Ahrefs' 3 Orphans und 7x 3XX bildet mein Crawl nicht 1:1 nach.
