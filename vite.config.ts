@@ -36,7 +36,20 @@ const canonicalPlugin = (mode: string): Plugin => ({
     const hero = isOfficial
       ? "/images/John-Foerster-Human-Flag-Friedenstaube-Pappeln-Berlin.webp"
       : "/portfolio/sport/John-Foerster-Akrobat-Sprung-Pfuetze-Wand-Reichstag.webp";
+    const links: [string, string][] = [
+      ...(isOfficial
+        ? ([["folks", "People"], ["sport", "Sport"], ["music", "Music"], ["publication", "Publication"],
+            ["landscape", "Landscape"], ["reportage", "Reportage"], ["stills", "Stills"]] as [string, string][])
+        : ([["photography", "Photography"], ["vernissage", "Vernissage"]] as [string, string][])),
+      ["ueber-dirk", "Über Dirk"], ["info", "Info & Anfrage"],
+      ["impressum", "Impressum"], ["datenschutzerklaerung", "Datenschutz"],
+    ];
+    const noscript =
+      "<h1>Dirk Mathesius – Fotograf in Berlin</h1>" +
+      "<p>Sport-, Portrait-, Musik- und Editorial-Fotografie aus Berlin, seit 1997.</p>" +
+      `<nav>${links.map(([f, l]) => `<a href="/${f}.html">${l}</a>`).join(" · ")}</nav>`;
     return html
+      .replaceAll("__DM_NOSCRIPT__", noscript)
       .replaceAll("__DM_CANONICAL_URL__", isOfficial ? siteUrl : OFFICIAL_URL)
       .replaceAll("__DM_HERO_PRELOAD__", hero);
   },

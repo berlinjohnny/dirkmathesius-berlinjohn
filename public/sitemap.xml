@@ -2,19 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://dirkmathesius.berlinjohn.de/</loc>
-    <lastmod>2026-10-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://dirkmathesius.berlinjohn.de/images/John-Foerster-Human-Flag-Friedenstaube-Pappeln-Berlin.webp</image:loc>
-      <image:title>Dirk Mathesius Fotograf Berlin – Human Flag zwischen Pappeln, Friedenstaube</image:title>
-      <image:caption>© Dirk Mathesius – Startfoto: Sportmodel John Förster in perfekter Human-Flag zwischen mächtigen Pappeln, weiße Friedenstaube auf blauem Shirt – 100 % real, ohne Bildbearbeitung</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://dirkmathesius.berlinjohn.de/photography.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -70,31 +59,31 @@
   </url>
   <url>
     <loc>https://dirkmathesius.berlinjohn.de/ueber-dirk.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dirkmathesius.berlinjohn.de/info.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dirkmathesius.berlinjohn.de/vernissage.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://dirkmathesius.berlinjohn.de/impressum.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://dirkmathesius.berlinjohn.de/datenschutzerklaerung.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>

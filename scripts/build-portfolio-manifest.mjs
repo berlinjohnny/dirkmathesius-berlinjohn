@@ -67,17 +67,17 @@ const seoByCat = {
   sport: {
     title:       "Sportfotografie Berlin – Dirk Mathesius",
     h1:          "Sport",
-    description: "Sportfotografie aus Berlin von Dirk Mathesius: Athleten, Action und Editorial – u. a. für Runners World und SCC Berlin. Echtes Material, ehrlich fotografiert.",
+    description: "Sportfotografie aus Berlin von Dirk Mathesius: Athleten, Action und Editorial, u. a. für Runners World und SCC Berlin. Ehrlich fotografiert.",
     intro:       "Sport in Bewegung, mit dem Mittelformat festgehalten – vom Generali-Halbmarathon vor dem Reichstag bis zu freien Arbeiten mit Akrobaten, Läufern und Skatern.",
   },
   folks: {
-    title:       "Portrait- & People-Fotografie Berlin – Dirk Mathesius",
+    title:       "Portrait & People Fotograf Berlin – Dirk Mathesius",
     h1:          "People",
-    description: "People- und Portraitfotografie aus Berlin von Dirk Mathesius: charaktervolle Menschen, ehrliche Momente und klares Licht – für Magazine, Agenturen und freie Arbeiten.",
+    description: "People- und Portraitfotografie aus Berlin von Dirk Mathesius: charaktervolle Menschen, ehrliche Momente und klares Licht – für Magazine und Agenturen.",
     intro:       "Menschen mit Charakter: Portrait- und People-Fotografie zwischen Auftragsarbeit und freier Beobachtung.",
   },
   music: {
-    title:       "Musik- & Konzertfotografie Berlin – Dirk Mathesius",
+    title:       "Musik- & Konzertfotografie – Dirk Mathesius",
     h1:          "Music",
     description: "Musik- und Konzertfotografie aus Berlin von Dirk Mathesius: Künstler, Bühne und Backstage – Atmosphäre statt Hochglanz.",
     intro:       "Musik in Bildern: Künstlerportraits, Bühne und Backstage – nah dran an der Energie des Moments.",
@@ -95,13 +95,13 @@ const seoByCat = {
     intro:       "Landschaft: Weite, Licht und Atmosphäre – ruhige Bilder mit Tiefe.",
   },
   stills: {
-    title:       "Stills- & Produktfotografie Berlin – Dirk Mathesius",
+    title:       "Stills & Produktfotografie – Dirk Mathesius",
     h1:          "Stills",
     description: "Stills- und Produktfotografie aus Berlin von Dirk Mathesius: präzise inszenierte Objekte, klares Licht – on location und im Studio.",
     intro:       "Stills: Objekte präzise in Szene gesetzt – mit Gefühl für Material, Form und Licht.",
   },
   publication: {
-    title:       "Editorial- & Publikationsfotografie Berlin – Dirk Mathesius",
+    title:       "Editorialfotografie Berlin – Dirk Mathesius",
     h1:          "Publication",
     description: "Editorial-Fotografie aus Berlin von Dirk Mathesius – veröffentlicht u. a. in Stern und Men's Health. Magazinstrecken mit Haltung.",
     intro:       "Editorial & Publikationen: Magazinstrecken und veröffentlichte Arbeiten – u. a. für Stern und Men's Health.",
@@ -110,7 +110,7 @@ const seoByCat = {
   photography: {
     title:       "Photography – Dirk Mathesius × John Förster",
     h1:          "Photography",
-    description: "Fotografien von Dirk Mathesius aus der Zusammenarbeit mit Sportmodel John Förster: Human Flag, Freerunning und Akrobatik in Berlin – echte Action, ohne Bildbearbeitung.",
+    description: "Fotografien von Dirk Mathesius mit Sportmodel John Förster: Human Flag, Freerunning und Akrobatik in Berlin. Echte Action, ohne Bildbearbeitung.",
     intro:       "Die gemeinsamen Arbeiten mit Dirk Mathesius – Akrobatik, Human Flag und Freerunning, alles real vor der Kamera entstanden. Buchungen laufen direkt über Dirk.",
   },
 };
@@ -845,7 +845,7 @@ ${blocks}
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
+${IS_FANPAGE ? "" : `  <url>
     <loc>${SITE}/</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
@@ -856,7 +856,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
       <image:caption>© Dirk Mathesius – Startfoto: Sportmodel John Förster in perfekter Human-Flag zwischen mächtigen Pappeln, weiße Friedenstaube auf blauem Shirt – 100 % real, ohne Bildbearbeitung</image:caption>
     </image:image>
   </url>
-${siteCategories.map(categoryUrl).join("\n")}
+`}${siteCategories.map(categoryUrl).join("\n")}
   <url>
     <loc>${SITE}/ueber-dirk.html</loc>
     <lastmod>${today}</lastmod>
@@ -1038,7 +1038,7 @@ const categoryPage = (c) => {
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>${E(seo.title)} | Portfolio</title>
+<title>${E(seo.title.length > 48 ? seo.title : `${seo.title} | Portfolio`)}</title>
 <meta name="description" content="${E(seo.description)}" />
 <link rel="canonical" href="${pageUrl}" />
 <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
@@ -1275,8 +1275,8 @@ const kollabPage = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Kollaborationen – Dirk Mathesius × John Förster | Sport & Action Berlin</title>
-<meta name="description" content="Sport- und Action-Fotografie von Dirk Mathesius mit Sportmodel John Förster (AcroBerlin) und den Förster-Brüdern – freie Fotokunst-Serie 2008–2026 und Behind the Scenes. 100 % real, ohne Bildbearbeitung." />
+<title>Kollaborationen – Dirk Mathesius × John Förster</title>
+<meta name="description" content="Sport- und Action-Fotografie von Dirk Mathesius mit Sportmodel John Förster und den Förster-Brüdern: Serie 2008–2026, ohne Bildbearbeitung." />
 <link rel="canonical" href="${kollabCanonical}" />
 <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -1285,6 +1285,7 @@ ${THEME_BOOT}
 <meta property="og:title" content="Kollaborationen – Dirk Mathesius × John Förster" />
 <meta property="og:description" content="Sport- & Action-Fotografie mit Sportmodel John Förster – freie Serie 2008–2026 & Behind the Scenes." />
 <meta property="og:url" content="${kollabCanonical}" />
+<meta property="og:image" content="${OFFICIAL}/images/og-vernissage-kollaborationsserie.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <link href="style.css" rel="stylesheet" type="text/css" />
 ${GOOGLE_FONT}
@@ -1669,8 +1670,8 @@ const ueberPersonLd = {
 
 writeFileSync(join(root, "public", "ueber-dirk.html"), subPage({
   canonical: `${SITE}/ueber-dirk.html`,
-  title: "Über Dirk Mathesius — Fotograf Berlin seit 1997 | Sport, Industrie, Editorial",
-  desc: "Dirk Mathesius: Berliner Fotograf seit 1997, über 30 Jahre Erfahrung. Sport, People, Industrie, Reportage & Editorial. Hasselblad-Mittelformat, getethert on location. Kunden: BMW Motorrad, Red Bull, adidas, audible, Stern, Men's Health.",
+  title: "Über Dirk Mathesius — Fotograf in Berlin seit 1997",
+  desc: "Dirk Mathesius, Berliner Fotograf seit 1997: Sport, People, Industrie, Reportage & Editorial. Kunden u. a. BMW Motorrad, Red Bull, adidas, Stern.",
   headLd: [ueberPersonLd],
   css: UEBER_CSS,
   body: ueberBody,
@@ -1780,7 +1781,7 @@ ${formHtml}`;
 writeFileSync(join(root, "public", "info.html"), subPage({
   canonical: `${SITE}/info.html`,
   title: "Info & Anfrage — Fotograf Berlin buchen | Dirk Mathesius",
-  desc: "Shooting mit Dirk Mathesius in Berlin anfragen: Sport, People, Editorial, Industrie. Pakete, FAQ & direkter Kontakt (Telefon, Formular). Bahrendorfer Straße 22, 12555 Berlin.",
+  desc: "Shooting mit Dirk Mathesius in Berlin anfragen: Sport, People, Editorial, Industrie. Pakete, FAQ und direkter Kontakt per Telefon oder Formular.",
   headLd: [infoLd, infoFaqLd],
   body: infoBody,
 }));
@@ -2035,8 +2036,8 @@ ${eventsFormHtml}
 
   writeFileSync(join(root, "public", "hochzeitsfotograf-berlin.html"), subPage({
     canonical: `${SITE}/hochzeitsfotograf-berlin.html`,
-    title: "Hochzeit, Business & Fashion Fotograf Berlin | Dirk Mathesius",
-    desc: "Fotograf in Berlin für Hochzeit, Familie & private Feiern, Business-Portraits, Bewerbungsfotos sowie Fashion- & Content-Shootings. Individuelles Angebot meist innerhalb von 24 Stunden.",
+    title: "Hochzeit & Business Fotograf Berlin | Dirk Mathesius",
+    desc: "Fotograf in Berlin für Hochzeit, private Feiern, Business-Portraits, Bewerbungsfotos und Fashion-Shootings. Angebot meist innerhalb von 24 Stunden.",
     headLd: [eventsServiceLd, eventsFaqLd, eventsBreadcrumbLd],
     css: EVENTS_CSS,
     og: { file: "og-hochzeitsfotograf-berlin.jpg", alt: "Hochzeit, Business & Fashion Fotograf Berlin – Dirk Mathesius, Angebot meist in 24 Stunden" },
@@ -2128,8 +2129,8 @@ if (IS_FANPAGE) {
 
   writeFileSync(join(root, "public", "vernissage.html"), subPage({
     canonical: `${SITE}/vernissage.html`,
-    title: "Vernissage-Idee — Kollaborationsserie sucht eine Wand | Dirk Mathesius × John Förster",
-    desc: "Die Kollaborationsserie von Dirk Mathesius und Jim&John Förster (2008–2026, Berlin) sucht eine erste Ausstellungsfläche — offen für Galerien und Partnerunternehmen, noch ohne festen Termin.",
+    title: "Vernissage-Idee: Dirk Mathesius × John Förster",
+    desc: "Die Serie von Dirk Mathesius und Jim&John Förster (2008–2026) sucht eine erste Ausstellungsfläche: offen für Galerien und Partner, noch ohne Termin.",
     css: VERN_CSS,
     og: { file: "og-vernissage-kollaborationsserie.jpg", alt: "Vernissage-Idee: Kollaborationsserie von Dirk Mathesius und Jim&John Förster, Berlin 2008–2026, sucht eine erste Wand" },
     body: vernBody,
