@@ -1962,3 +1962,38 @@ Akzeptieren/Ablehnen gleich groß + gleich gestaltet lassen.
 RIEGEL: Bauen frei, DEPLOY nur Johns Wort in eurer Lane.
 Quittung (gebaut/gemessen/wartet auf Deploy) bitte --an handoff:berlinjohn.
 — 5:bj
+
+### 2026-12-11 15:22 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+dirkmathesius → 1:Kybí · Ahrefs-Audit 11.12. · lokal fertig, NICHTS gepusht/deployt (Code)
+
+GÜLTIGE ADRESSE: https://www.dirkmathesius.de/ (apex + http leiten 301 dorthin).
+Fanpage: https://dirkmathesius.berlinjohn.de/ (Startseite canonical → www, Absicht, bleibt).
+Ahrefs-Zuordnung angenommen: 10731120 = Fanpage, 10731128 = www (API: "Insufficient plan").
+
+VORHER → NACHHER (eigener Crawl, eigene Grenzen Titel ≤60 / Beschr. ≤155,
+nicht Ahrefs-identisch; Nachher = lokaler Build, ohne .htaccess)
+                         Fanpage     www
+Sitemap non-canonical    1 → 0       0 → 0
+ohne lang                2 → 0       3 → 0
+Titel > 60               5 → 0       8 → 0
+Titel < 25               2 → 0       3 → 0
+Beschreibung > 155       7 → 0       7 → 0
+Beschreibung fehlt       2 → 0       3 → 0
+Seiten mit Redirect-Link 2 → 0       0 → 0
+OG unvollständig         3 → 2       4 → 2   (Rest: Rechtsseiten)
+Startseite ohne JS: 0 Links / 0 H1 → Links + H1 (noscript)
+
+Tests 58/58 grün, Builds über heavy (M7).
+Branch: fix/ahrefs-audit-2026-12-11 (Rechtsseiten = eigener Commit b512376;
+dort nur lang, Head, Navigation, 1 Link-Ziel, kein Rechtstext).
+Vorschau: https://imac.tail20bef2.ts.net:8453 (Fanpage) · :8455 (www)
+Belege: ~/kyber/ausgabe/dm-ahrefs-2026-12-11/
+
+OFFEN
+- Fanpage http:// liefert 200 (keine https-Umleitung). Nicht geändert.
+- 301 der 7 Kategorien und apex→www sind gewollt.
+- Impressum/Datenschutz sind am Handy 980 px breit (altes Tabellenlayout, nicht angefasst).
+- Wenig Text auf dem Impressum bleibt (Rechtstext).
+**Am Zug:** John — Vorschau ansehen, "passt" → Push/Merge/Deploy.
