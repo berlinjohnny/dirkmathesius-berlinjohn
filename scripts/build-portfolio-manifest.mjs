@@ -2137,3 +2137,25 @@ if (IS_FANPAGE) {
   }));
   console.log("✅ vernissage.html — Ausstellungsanfrage Kollaborationsserie (nur Fanpage, DM-4 Idee-Stufe)");
 }
+
+// ─── Rechtsseiten: NUR <html lang>, <head> und Link-Ziele ────────────────────
+// Der Rechtstext selbst wird nie angefasst. Die Navigation folgt der Variante,
+// damit die Fanpage nicht auf ihre eigenen Weiterleitungen verlinkt.
+const LEGAL = {
+  impressum: { title: "Impressum – Dirk Mathesius Fotograf Berlin", desc: "Impressum der Website von Dirk Mathesius, Fotograf in Berlin: Anbieterkennzeichnung und Kontakt." },
+  datenschutzerklaerung: { title: "Datenschutzerklärung – Dirk Mathesius", desc: "Datenschutzerklärung der Website von Dirk Mathesius, Fotograf in Berlin: Informationen zur Verarbeitung personenbezogener Daten." },
+};
+const legalNav = siteNavOrder
+  .map((id) => `            <td class="navi"><a href="${id}.html">${navLabel(id)}</a></td>\n`)
+  .join("") + `            <td class="navi"><a href="info.html">info</a></td>\n`;
+for (const [id, m] of Object.entries(LEGAL)) {
+  const file = join(root, "public", `${id}.html`);
+  let html = readFileSync(file, "utf8")
+    .replace(/<html(?![^>]*\slang=)/, '<html lang="de"')
+    .replace(/<title>[^<]*<\/title>(\n<meta name="description"[^\n]*\n<link rel="canonical"[^\n]*)?/,
+      `<title>${E(m.title)}</title>\n<meta name="description" content="${E(m.desc)}" />\n<link rel="canonical" href="${SITE}/${id}.html" />`)
+    .replace(/(?:[ \t]*<td class="navi"><a href="[^"]*">.*<\/td>\n)+/, legalNav)
+    .replaceAll('href="/impressum"', 'href="/impressum.html"');
+  writeFileSync(file, html);
+}
+console.log("✅ Rechtsseiten — lang/Titel/Beschreibung/Navigation je Variante");
