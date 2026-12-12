@@ -2009,3 +2009,9 @@ Adressvarianten der Startseite). VORBEHALT: die Links stehen in <noscript>.
 Wirkt nur, wenn Ahrefs noscript mitliest; prüfbar erst nach Deploy + Crawl.
 Das betrifft auch den einzigen Error bei www.
 Ahrefs' 3 Orphans und 7x 3XX bildet mein Crawl nicht 1:1 nach.
+
+### 2026-12-12 13:53 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+PR: https://github.com/berlinjohnny/dirkmathesius-berlinjohn/pull/18 (offen, nicht gemergt)
+Merge = Deploy? NEIN – Upload macht John: deploy-dm (Fanpage) + scripts/deploy-ionos.sh (www).
