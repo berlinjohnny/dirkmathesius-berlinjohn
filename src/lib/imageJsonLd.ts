@@ -3,7 +3,7 @@
 // schema.org ImageGallery built from the embedded XMP/IPTC metadata of each photo.
 // Render via react-helmet-async:
 //   <Helmet><script type="application/ld+json">{JSON.stringify(imageGalleryJsonLd)}</script></Helmet>
-// Updated: 2026-10-05
+// Updated: 2026-12-11
 
 export const imageGalleryJsonLd = {
   "@context": "https://schema.org",
