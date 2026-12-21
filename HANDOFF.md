@@ -2015,3 +2015,8 @@ Ahrefs' 3 Orphans und 7x 3XX bildet mein Crawl nicht 1:1 nach.
 
 PR: https://github.com/berlinjohnny/dirkmathesius-berlinjohn/pull/18 (offen, nicht gemergt)
 Merge = Deploy? NEIN – Upload macht John: deploy-dm (Fanpage) + scripts/deploy-ionos.sh (www).
+
+### 2026-12-21 12:56 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+Kybí 21.12.: SEO-Überarbeitung #18 (1fbd773) auf Johns Wort live: www per scripts/deploy-ionos.sh (14 Seiten 200, neue Titel, lang=de, erfunden=404), Fanpage per deploy-dm. Additiv, nichts gelöscht. GSC-Stand 3 Monate: 668 Impr (+138 %), 38 Klicks (+58 %), Pos 9,1. Präsentation: ~/kyber/ausgabe/dirk/dirkmathesius-status-2026-12.pdf. Nächste Schritte offen: Landeseiten Charakterportrait/Sportfotograf Berlin.
