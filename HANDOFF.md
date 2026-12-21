@@ -2042,3 +2042,37 @@ AUFGABE, in dieser Reihenfolge:
 RIEGEL: Klientenfläche. Bauen, Tests, PR und Local-Link sind frei. DEPLOY nur auf Johns Wort (Local-Link zuerst). Rechtstexte, Kontaktformular und Dirks Kontaktdaten nicht ändern. Keine Telefonnummer von John. Keine Anzeigen. Fotos nur aus Dirks vorhandenem Portfolio.
 
 MELDUNG: Plan und erste Vorschau per `handoff dirkmathesius --an handoff:kyber`, kurz, mit Local-Link.
+
+### 2026-12-21 16:53 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+Kybí 21.12.: Städte-Ausbau dirkmathesius.de — Plan + erste Staffel fertig, KEIN Deploy.
+
+PR: https://github.com/berlinjohnny/dirkmathesius-berlinjohn/pull/19 (offen, nicht gemergt)
+Plan: docs/staedte-ausbau.md (im PR)
+LOCAL-LINK (nur Tailnet, www-Stand):
+ https://imac.tail20bef2.ts.net:8458/einsatzorte.html
+ …/charakterportrait-berlin.html · …/sportfotograf-berlin.html
+ …/businessfotograf-hamburg.html (-muenchen, -frankfurt, -koeln, -duesseldorf)
+
+GEBAUT: 2 Berlin-Seiten, 5 Stadtseiten (Businessfotograf), Übersicht Einsatzorte,
+Sitemap/llms/Fußzeile/Links aus folks+sport — nur offizielle Domain. Anreise-Satz
+wörtlich nach Johns Wort, keine Preise/Nummer/Formular. Tests 135/135 (heavy),
+390 px ohne Überlauf, alle 40 Bilder 200. Eigenanteil gemessen 50–55 % (Ziel ⅓).
+
+NACHFRAGE-BELEG (ehrlich): Ahrefs "Insufficient plan" → keine Volumina. Beleg =
+GSC (Berlin-Begriffe) + Google-Autovervollständigung (13 Städte × 12 Leistungen,
+Rohdaten im PR). businessfotograf <stadt> hat Vorschläge in 13/13 Städten.
+sportfotograf <stadt> = Läufer-Teilnehmerfotos (marathon/hyrox), nicht B2B.
+charakterportrait: 0 Vorschläge überall → nur Berlin, keine Stadtvarianten.
+
+PORTFOLIO-BEZUG: nur Hamburg (viele echte Arbeiten) und München (1 Bild). Frankfurt,
+Köln, Düsseldorf: kein Einsatz behauptet, Eigenanteil aus Branchen/Messen/Anreise.
+Bildzeilen nennen den echten Aufnahmeort; Test prüft das gegen die Metadaten.
+
+ENTSCHEIDUNGEN FÜR JOHN (Vorschlag in Klammern):
+ 1) Staffel 2 = Leipzig, Dresden, Hannover vor Stuttgart/Nürnberg (nah, Anreise 189–290 km).
+ 2) Deploy: erst Dirk die Seiten zeigen? Texte nennen Messen/Branchen, keine Kunden.
+ 3) B2C-Städte (Hochzeit) erst nach 4–6 Wochen Messung.
+Messpunkt: 4–6 Wochen nach Deploy, Berlin-Seiten gegen folks/sport (Kannibalisierung).
+Merge ≠ Deploy: Upload per scripts/deploy-ionos.sh nur auf Johns Wort.
