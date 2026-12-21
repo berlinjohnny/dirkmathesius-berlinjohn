@@ -1,0 +1,50 @@
+{
+ "Hamburg": {
+  "km": 290,
+  "min": 179
+ },
+ "München": {
+  "km": 585,
+  "min": 351
+ },
+ "Frankfurt am Main": {
+  "km": 546,
+  "min": 333
+ },
+ "Köln": {
+  "km": 574,
+  "min": 342
+ },
+ "Düsseldorf": {
+  "km": 572,
+  "min": 338
+ },
+ "Stuttgart": {
+  "km": 634,
+  "min": 389
+ },
+ "Leipzig": {
+  "km": 189,
+  "min": 129
+ },
+ "Dresden": {
+  "km": 191,
+  "min": 134
+ },
+ "Hannover": {
+  "km": 290,
+  "min": 183
+ },
+ "Nürnberg": {
+  "km": 438,
+  "min": 273
+ },
+ "Wien": {
+  "km": 678,
+  "min": 447
+ },
+ "Zürich": {
+  "km": 857,
+  "min": 523
+ }
+}
