@@ -2076,3 +2076,17 @@ ENTSCHEIDUNGEN FÜR JOHN (Vorschlag in Klammern):
  3) B2C-Städte (Hochzeit) erst nach 4–6 Wochen Messung.
 Messpunkt: 4–6 Wochen nach Deploy, Berlin-Seiten gegen folks/sport (Kannibalisierung).
 Merge ≠ Deploy: Upload per scripts/deploy-ionos.sh nur auf Johns Wort.
+
+### 2026-12-21 19:58 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+## Städte-Ausbau: Staffel 2 gebaut (21.12., Nachtrag)
+Johns „A + B“ umgesetzt, weiter nur PR + Local-Link, KEIN Deploy.
+- B: Leipzig (189 km), Dresden (191), Hannover (290) gebaut.
+  Commit 70c3508 auf feat/staedte-ausbau, PR #19 (jetzt 11 Seiten).
+- Tests 138/138 grün (heavy). Kein Einsatz in den Städten behauptet,
+  Bildzeilen mit echtem Aufnahmeort, Anreise-Satz wörtlich.
+- Local-Link: https://imac.tail20bef2.ts.net:8458/einsatzorte.html
+- A: Dirk zeigen = Johns Schritt (Nachricht an Dirk). Entwurf liegt
+  im Chat an John. Von mir geht nichts an Dirk.
+- Offen: Deploy nur auf Johns Wort (scripts/deploy-ionos.sh).
