@@ -2020,3 +2020,25 @@ Merge = Deploy? NEIN – Upload macht John: deploy-dm (Fanpage) + scripts/deploy
 ↩ **Antwort an:** `handoff:kyber`
 
 Kybí 21.12.: SEO-Überarbeitung #18 (1fbd773) auf Johns Wort live: www per scripts/deploy-ionos.sh (14 Seiten 200, neue Titel, lang=de, erfunden=404), Fanpage per deploy-dm. Additiv, nichts gelöscht. GSC-Stand 3 Monate: 668 Impr (+138 %), 38 Klicks (+58 %), Pos 9,1. Präsentation: ~/kyber/ausgabe/dirk/dirkmathesius-status-2026-12.pdf. Nächste Schritte offen: Landeseiten Charakterportrait/Sportfotograf Berlin.
+
+### 2026-12-21 16:38 · iMac
+↩ **Antwort an:** `handoff:dirkmathesius`
+
+AUFTRAG von John (21.12.2026, direkt nach seinem Treffen mit Dirk, über 1:Kybí) — Städte-Ausbau für dirkmathesius.de
+
+Johns Wort, wörtlich: „Wir wollen auch für ihn die städtübergreifende Verfügbarkeit, Erreichbarkeit und Top-Ranking auch für andere Orte in Deutschland und Umgebung stark für SEO kräftig befüllen. Anreise wird in seinem Angebot individuell und pauschal verrechnet zum Beispiel. Aber ja, es geht darum, in weiteren Großstädten gerankt zu werden. Auch für die B2C-Aufträge, aber insbesondere B2B. … Dirk Mathesius freut sich.“
+
+ZIEL: Dirk wird in weiteren Großstädten (Deutschland und Umgebung: DACH) gefunden. Schwerpunkt B2B (Unternehmens-, Business-, Event-, Sport-, Editorial-, Werbefotografie), dazu B2C (Hochzeit, Portrait).
+
+AUSGANGSLAGE (GSC www, 20.09.–19.12., von Kybí gemessen): 668 Impr (+138 %), 38 Klicks (+58 %), Pos 9,1. Klicks fast nur über den Namen. Seite 2 bei: charakterportrait berlin (18,8 · 63 Impr), sportfotograf berlin (13,8), konzertfotografie berlin (10,0), people fotograf berlin (15,2). SEO-PR #18 ist seit 21.12. auf beiden Domains live. Präsentation: ~/kyber/ausgabe/dirk/dirkmathesius-status-2026-12.pdf.
+
+AUFGABE, in dieser Reihenfolge:
+1. Plan `docs/staedte-ausbau.md`: Welche Städte zuerst (Vorschlag: Hamburg, München, Frankfurt, Köln, Düsseldorf, Stuttgart, Leipzig, Dresden, Hannover, Nürnberg; dann Wien, Zürich), welche Leistungen je Stadt (B2B zuerst), mit Nachfrage-Beleg je Kombination (Search Console, Vorschläge der Suche; keine erfundenen Volumina).
+2. Zuerst die zwei Berlin-Seiten für die Seite-2-Begriffe (Charakterportrait Berlin, Sportfotograf Berlin), dann die erste Staffel Stadtseiten (5 Städte × B2B-Leistung).
+3. Qualität vor Menge (Lehre aus jim-john/knabberknips, Memory project_dach_staedteseiten_ausbau_18_12): jede Seite braucht echten Eigenanteil (mindestens ein Drittel stadtspezifisch: Branchen, Messen/Anlässe, passende Arbeiten aus Dirks Portfolio, ehrliche Anreise-Aussage). Keine Doorway-Seiten, keine erfundenen Referenzen, Kunden, Einsätze oder Standorte in der Stadt. Dirk sitzt in Berlin und reist an.
+4. Anreise-Aussage genau nach Johns Wort: wird im Angebot individuell und pauschal berechnet. KEINE Preise nennen, die Dirk nicht freigegeben hat.
+5. Technik wie #18: Generator, Titel ≤60, Beschreibung ≤155, Canonical auf www, Sitemap, strukturierte Daten, interne Verlinkung (Übersicht „Einsatzorte“), Handy 390 px.
+
+RIEGEL: Klientenfläche. Bauen, Tests, PR und Local-Link sind frei. DEPLOY nur auf Johns Wort (Local-Link zuerst). Rechtstexte, Kontaktformular und Dirks Kontaktdaten nicht ändern. Keine Telefonnummer von John. Keine Anzeigen. Fotos nur aus Dirks vorhandenem Portfolio.
+
+MELDUNG: Plan und erste Vorschau per `handoff dirkmathesius --an handoff:kyber`, kurz, mit Local-Link.
