@@ -29,7 +29,7 @@ Suchvolumina abrufbar. **Es werden daher keine Volumina genannt.**
 21.12.2026, 13 Städte × 12 Leistungen). Ein Vorschlag heißt: *wird gesucht*.
 Er heißt **nicht**, wie oft. Rohdaten + Skript: `docs/staedte-ausbau-rohdaten/`.
 Ranking der Belege: `businessfotograf <stadt>` liefert in **allen** Städten
-Vorschläge (nur Nürnberg: 1, Stuttgart: ohne den Einzelbegriff, nur „-grafie/-foto“).
+Vorschläge (Nürnberg nur 1 Vorschlag; Stuttgart nur „-fotografie/-foto“, nicht „-fotograf“).
 
 ## 2. Beleg je Leistung (Anzahl Städte von 13 mit mindestens einem Vorschlag)
 
@@ -38,12 +38,12 @@ Vorschläge (nur Nürnberg: 1, Stuttgart: ohne den Einzelbegriff, nur „-grafie
 | businessfotograf / -fotografie / -foto | 13 von 13 | **B2B-Kernbegriff, überall belegt** |
 | werbefotograf / -fotografie | 12 von 13 (Berlin: 0) | B2B, belegt |
 | produktfotograf / -fotografie | 13 von 13 (Berlin: nur „jobs“) | B2B, belegt, aber ohne Dirks Schwerpunkt |
-| industriefotograf / -fotografie | 9 von 13 | B2B, Dirk hat Industrie-Arbeiten (Eurovia u. a.) |
+| industriefotograf / -fotografie | 10 von 13 (ohne Hamburg, Wien, Nürnberg) | B2B, Dirk hat Industrie-Arbeiten (Eurovia u. a.) |
 | eventfotograf | 12 von 13 | B2B, ein Vorschlag je Stadt |
 | sportfotograf | 13 von 13 | **Achtung:** endet fast überall auf marathon / hyrox / mammutmarsch = Läufer, die ihre Teilnehmerfotos suchen. Das ist **nicht** Dirks B2B-Leistung (Marken, Magazine, Verbände). Nicht als B2B-Beleg zählen. |
 | konzertfotograf | 4 von 13 (Berlin, Hamburg, München, Wien) | schwach |
 | charakterportrait | **0 von 13**, auch Berlin | nur GSC trägt die Berlin-Seite. **Keine Stadtvarianten bauen.** |
-| reportage-/imagefotograf | 3 von 13 | zu schwach |
+| reportagefotograf / imagefotograf | 2 bzw. 1 von 13 | zu schwach |
 | hochzeitsfotograf (B2C) | 13 von 13, je ≥5 Vorschläge | B2C-Nachfrage stark, Wettbewerb ebenso; **zweite Welle** |
 
 ## 3. Städte-Reihenfolge
