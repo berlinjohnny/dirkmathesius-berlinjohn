@@ -11,6 +11,7 @@
 export const ANREISE = (ort) =>
   `Dirk arbeitet von Berlin aus und reist zu dir nach ${ort}. Die Anreise wird im Angebot individuell und pauschal berechnet.`;
 
+// Staffel 1: Hamburg, München, Frankfurt, Köln, Düsseldorf. Staffel 2: Leipzig, Dresden, Hannover.
 // Straßenkilometer ab Berlin: OSRM, gemessen 21.12.2026 (docs/staedte-ausbau-rohdaten/).
 export const STAEDTE = [
   {
@@ -132,6 +133,78 @@ export const STAEDTE = [
       ["Kann Dirk zu einer Messe in Düsseldorf kommen?", "Eine Messe kann Anlass für Standbilder, Team-Portraits oder Reportage am Messetag sein. Wie viel der Veranstalter erlaubt, klären wir vorab im Briefing."],
     ],
     nachbarn: ["koeln", "frankfurt"],
+  },
+  {
+    slug: "leipzig", ort: "Leipzig", km: 189,
+    title: "Businessfotograf Leipzig – Dirk Mathesius",
+    desc: "Businessfotograf für Leipzig: Portrait, Industrie, Produkt und Reportage von Dirk Mathesius. Anreise ab Berlin im Angebot pauschal.",
+    lead: "Automobilwerke, Logistik-Drehkreuz, Medien und eine Messestadt mit Tradition: Leipzig wächst, und Unternehmen dort haben viel zu zeigen. Dirk Mathesius fotografiert für Unternehmen in Leipzig, von Berlin aus.",
+    branchen: [
+      "Leipzig ist Standort von Automobilwerken und ihren Zulieferern, hat rund um den Flughafen ein großes Logistik- und Frachtdrehkreuz und beheimatet Medienhäuser, Energieversorger und eine wachsende Gründerszene. Dazu kommen Universität, Forschungsinstitute und ein dichter Mittelstand aus Maschinenbau und Dienstleistung. Gefragt sind Bilder, die Abläufe und Menschen zeigen: Schichtteams, Hallen, Lager, Fuhrpark.",
+      "Typische Anlässe sind Recruiting-Bilder für Fachkräfte in Produktion und Logistik, Portraits der Geschäftsführung, Bilder für Nachhaltigkeits- und Geschäftsberichte und Reportagen von Werkseröffnungen, Jubiläen und Betriebsfesten.",
+    ],
+    anlaesse: "Die Leipziger Messe ist mit der Leipziger Buchmesse, der denkmal und der Intec ein fester Termin für Verlage, Restauratoren und Industrie. Wer dort ausstellt, braucht vorab Produkt- und Teambilder und am Messetag Reportage vom Stand.",
+    fit: "Ein Einsatz in Leipzig ist in Dirks Portfolio nicht belegt, und diese Seite behauptet keinen. Gezeigt werden Arbeiten aus Bau, Technik und Wartung, die zu den Leipziger Branchen passen, jeweils mit ihrem echten Aufnahmeort:",
+    fitSchluss: "Diese Reportagen entstanden unter anderem für Eurovia Vinci und Kieback & Peter. Sie zeigen, wie Dirk in Werkstatt, Anlage und Baustelle arbeitet.",
+    bilder: [
+      ["Eurovia-Mechaniker-Werkastatt-Baumaschine.webp", "Mechaniker in der Werkstatt-Halle bei der Reparatur eines Asphalt-Fertigers, für Eurovia Vinci"],
+      ["Eurovia-Asphaltbau-Autobahn-Drohne.webp", "Autobahnsanierung aus der Drohnenperspektive, für Eurovia Vinci"],
+      ["Kieback-und-Peter-Elektronikerin-Wartung.webp", "Elektronikerin bei der Wartung einer Anlage, für eine PR-Kampagne von Kieback & Peter"],
+      ["insituform-Baustelle-inline-tubing-Kanalsanierung.webp", "Kanalsanierung mit Kamera-Roboter, für insituform"],
+    ],
+    faq: [
+      ["Kann Dirk zur Leipziger Messe kommen?", "Eine Messe kann der Anlass für einen Auftrag sein, etwa Standbilder vorab, Team-Portraits oder Reportage am Messetag. Welche Akkreditierung der Veranstalter verlangt, klären wir vorab im Briefing."],
+      ["Fotografiert Dirk in Werkhallen und Logistikzentren?", "Arbeiten in Werkstatt, Werk und auf der Baustelle gehören zu seinem Portfolio. Zugang, Schutzkleidung und Sicherheitsunterweisung klären Auftraggeber und Dirk vorab im Briefing."],
+    ],
+    nachbarn: ["dresden", "hannover"],
+  },
+  {
+    slug: "dresden", ort: "Dresden", km: 191,
+    title: "Businessfotograf Dresden – Dirk Mathesius",
+    desc: "Businessfotograf für Dresden: Portrait, Industrie, Produkt und Reportage von Dirk Mathesius. Anreise ab Berlin im Angebot pauschal.",
+    lead: "Mikroelektronik, Forschung, Maschinenbau und eine weltbekannte Kulisse: Dresden verbindet Hightech und Kultur. Dirk Mathesius fotografiert für Unternehmen in Dresden, von Berlin aus.",
+    branchen: [
+      "Dresden ist ein Zentrum der Mikroelektronik und Halbleiterfertigung, dazu kommen Forschungsinstitute, die Technische Universität, Medizintechnik, Maschinen- und Anlagenbau und ein starker Tourismus. Hightech-Firmen brauchen Bilder, die Präzision zeigen und doch Menschen in den Mittelpunkt stellen: Fachkräfte am Arbeitsplatz, Teams in Laboren und Werkhallen, Portraits der Gründer und Geschäftsführung.",
+      "Anlässe sind hier vor allem Employer-Branding für gesuchte Fachkräfte, Bilder für Fördermittel- und Forschungskommunikation, Portraits für Websites und Geschäftsberichte und Reportagen von Eröffnungen und Kongressen.",
+    ],
+    anlaesse: "Als Rahmen für Marken-Aktionen und Reportage dienen große Stadtereignisse wie der Dresdner Striezelmarkt und die Filmnächte am Elbufer. Dazu kommen Branchentreffen und Kongresse an Universität und Instituten.",
+    fit: "Ein Einsatz in Dresden ist in Dirks Portfolio nicht belegt, und diese Seite behauptet keinen. Gezeigt werden Arbeiten aus Werk, Werkstatt und Unternehmensportrait, jeweils mit ihrem echten Aufnahmeort:",
+    fitSchluss: "Diese Arbeiten entstanden unter anderem für MEBAN Fensterbau und die Stadtwerke Torgelow. Sie zeigen, wie Dirk Menschen an Maschinen und im Werk in Szene setzt.",
+    bilder: [
+      ["Meban-Fensterbau-Werk-Arbeiter.webp", "Neubrandenburg: Mitarbeiter an einer Maschine in der Werkhalle, Kampagne für MEBAN Fensterbau"],
+      ["Stefan-Schewe_MEBAN.webp", "Neubrandenburg: Inhaber Stefan Schewe von MEBAN auf einem Steg am Tollensesee"],
+      ["Schweissen-Arbeiter-Stadtwerke-Torgelow.webp", "Zwei Arbeiter beim Schweißen in der Werkstatt, Imagekampagne der Stadtwerke Torgelow"],
+      ["Eurovia-Arbeiter-PSA-Assphaltmischwerk.webp", "Schönerlinde: Mitarbeiter des Asphalt-Mischwerks, für Eurovia Vinci (Hasselblad 501c)"],
+    ],
+    faq: [
+      ["Kann Dirk in Laboren oder Reinräumen fotografieren?", "Das hängt von den Vorgaben des Betreibers ab. Zugang, Schutzkleidung und was im Bild erscheinen darf, klären Auftraggeber und Dirk vorab im Briefing."],
+      ["Fotografiert Dirk auch Portraits für Gründer und Forschungsteams?", "Ja, Portraits für Geschäftsführung, Teams und Fachkräfte gehören zu seinen Aufträgen. Gearbeitet wird im Mittelformat bei dir vor Ort, im Büro, im Labor oder an einem Ort, den ihr gemeinsam wählt."],
+    ],
+    nachbarn: ["leipzig", "hannover"],
+  },
+  {
+    slug: "hannover", ort: "Hannover", km: 290,
+    title: "Businessfotograf Hannover – Dirk Mathesius",
+    desc: "Businessfotograf für Hannover: Portrait, Industrie, Produkt und Reportage von Dirk Mathesius. Anreise ab Berlin im Angebot pauschal.",
+    lead: "Weltleitmesse der Industrie, Versicherungen, Fahrzeugbau und Zulieferer: Hannover ist ein Standort, an dem Auftreten zum Geschäft gehört. Dirk Mathesius fotografiert für Unternehmen in Hannover, von Berlin aus.",
+    branchen: [
+      "Hannover ist Messestadt, Sitz großer Versicherer und Finanzdienstleister und Standort von Fahrzeugbau, Reifen- und Gummiindustrie und Zulieferern. Dazu kommen Maschinenbau, Landwirtschaftstechnik und ein breiter Mittelstand rund um die Messe. Das verlangt eine ruhige, verlässliche Bildsprache: Portraits mit Haltung, Produkte und Anlagen im Zusammenhang, Teams bei der Arbeit.",
+      "Häufige Anlässe sind Standbilder und Teamportraits vor Messen, Führungskräfte-Portraits für Geschäftsberichte, Bilder für Recruiting und Reportagen von Kundenveranstaltungen und Betriebsjubiläen.",
+    ],
+    anlaesse: "Das Messegelände Hannover richtet unter anderem die Hannover Messe (Industrie), die Domotex (Bodenbeläge), die EuroTier (Tierhaltung) und die IAA Transportation (Nutzfahrzeuge) aus. Jede dieser Messen verlangt eigene Bilder: Produkte und Anlagen vorab, Team-Portraits am Stand und Reportage am Messetag.",
+    fit: "Ein Einsatz in Hannover ist in Dirks Portfolio nicht belegt, und diese Seite behauptet keinen. Gezeigt werden Portraits und Reportagen, die zu den Hannoveraner Branchen passen, jeweils mit ihrem echten Aufnahmeort:",
+    fitSchluss: "Diese Arbeiten entstanden unter anderem für nebenan.de, eine Amazon-Kampagne der Agentur Zucker PR und Eurovia Vinci. Sie zeigen, wie Dirk Menschen im Büro, im Event und auf der Baustelle fotografiert.",
+    bilder: [
+      ["Axumawit-Berhe_Managerin-nebenande.webp", "Berlin: Managerin von nebenan.de im Büro, Portrait für das Unternehmen"],
+      ["Viviane-Geppert_Amazon-Weihnachtskampagne.webp", "Berlin: Moderatorin Viviane Geppert für eine Amazon-Weihnachtskampagne (Agentur Zucker PR)"],
+      ["Eurovia-Brückenbau-Autobahn-Drohne.webp", "Wildbrücke über der laufenden Autobahn A7, aus der Drohne, für Eurovia Vinci"],
+      ["Malick-Bauer-hate-aid-kampagne.webp", "Der Schauspieler Malick Bauer für eine Kampagne der NGO Hate Aid"],
+    ],
+    faq: [
+      ["Kann Dirk zur Hannover Messe oder einer anderen Messe kommen?", "Eine Messe kann der Anlass für einen Auftrag sein, etwa Standbilder vorab, Team-Portraits oder Reportage am Messetag. Welche Akkreditierung der Veranstalter verlangt, klären wir vorab im Briefing."],
+      ["Kann Dirk Führungskräfte in einem Versicherungs-Hochhaus fotografieren?", "Ja, Portraits für Geschäftsführung und Vorstand gehören zu seinen Aufträgen. Anmeldung, Zugang und Zeitfenster klären wir vorab im Briefing."],
+    ],
+    nachbarn: ["leipzig", "hamburg"],
   },
 ];
 
