@@ -2090,3 +2090,19 @@ Johns „A + B“ umgesetzt, weiter nur PR + Local-Link, KEIN Deploy.
 - A: Dirk zeigen = Johns Schritt (Nachricht an Dirk). Entwurf liegt
   im Chat an John. Von mir geht nichts an Dirk.
 - Offen: Deploy nur auf Johns Wort (scripts/deploy-ionos.sh).
+
+### 2026-12-22 23:02 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+## Städte-Ausbau LIVE auf www (21.12., 23:0x, Johns Deploy)
+PR #19 gemergt (5298fef), John deployte per scripts/deploy-ionos.sh.
+Live nachgemessen: alle 11 Seiten www = 200 (8 Stadtseiten,
+charakterportrait-berlin, sportfotograf-berlin, einsatzorte).
+Canonical auf www, Sitemap 11 Treffer, Anreise-Satz vorhanden,
+Impressum/Datenschutz/info/Startseite 200. Fanpage: 0 der Seiten
+(404), Fanpage-Sitemap 0 Treffer.
+Messpunkt: GSC in 4-6 Wochen (Berlin-Seiten gegen folks/sport).
+Nicht gemessen: Indexierung (Search Console „Indexierung beantragen"
+ist Johns/Dirks Schritt), echtes iPhone.
+Offen für John: Staffel 3 (Stuttgart, Nürnberg), Hochzeit je Stadt erst
+nach der Messung.
