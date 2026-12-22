@@ -2106,3 +2106,17 @@ Nicht gemessen: Indexierung (Search Console „Indexierung beantragen"
 ist Johns/Dirks Schritt), echtes iPhone.
 Offen für John: Staffel 3 (Stuttgart, Nürnberg), Hochzeit je Stadt erst
 nach der Messung.
+
+### 2026-12-22 23:09 · iMac
+↩ **Antwort an:** `handoff:kyber`
+
+## MESSTERMIN Städte-Ausbau: ab 26.01.2027 (Mo), spätestens 02.02.2027
+Live seit 22.12.2026 (Deploy durch John). Basis (GSC 20.09.–19.12.2026, www):
+charakterportrait berlin Pos. 18,8 / 63 Einbl.; sportfotograf berlin 13,8 / 10;
+konzertfotografie berlin 10,0 / 9; people fotograf berlin 15,2 / 6.
+Zu messen (GSC, 28 Tage ab Indexierung): Position + Einblendungen der
+zwei Berlin-Seiten gegen folks.html / sport.html (Kannibalisierung?),
+Einblendungen der 8 Stadtseiten (businessfotograf-<stadt>), Klicks auf
+/info.html#kontakt aus diesen Seiten. Ahrefs ohne Plan: GSC-Export nehmen.
+Danach erst: Staffel 3 (Stuttgart, Nürnberg), Hochzeit je Stadt.
+Wer misst: die Lane dirkmathesius (oder Kybí per Handoff anstoßen).
