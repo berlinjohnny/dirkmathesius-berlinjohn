@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
+import { baueSeiten, STAEDTE_CSS, STAEDTE, BERLIN_SEITEN, dateiName, ALLE_DATEIEN } from "./staedte-daten.mjs";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -881,7 +882,13 @@ ${IS_FANPAGE ? `  <url>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-`}${IS_FANPAGE ? "" : `  <url>
+`}${IS_FANPAGE ? "" : ALLE_DATEIEN.map((f) => `  <url>
+    <loc>${SITE}/${f}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>${f.startsWith("businessfotograf-") ? "0.7" : "0.8"}</priority>
+  </url>
+`).join("")}${IS_FANPAGE ? "" : `  <url>
     <loc>${SITE}/kollaborationen.html</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
@@ -957,6 +964,9 @@ const llms = IS_FANPAGE
 - [Publication](${SITE}/publication.html): Editorial Photography (Stern, Men's Health).
 - [Hochzeit & private Feiern](${SITE}/hochzeitsfotograf-berlin.html): Hochzeitsfotograf Berlin, Verlobung,
   Geburtstag & private Feiern — individuelles Angebot meist innerhalb von 24 Stunden.
+- [Charakterportrait Berlin](${SITE}/charakterportrait-berlin.html): Portraits mit Haltung für Magazine, Marken und Menschen.
+- [Sportfotograf Berlin](${SITE}/sportfotograf-berlin.html): Sportfotografie für Marken, Magazine und Verbände.
+- [Einsatzorte](${SITE}/einsatzorte.html): Dirk arbeitet von Berlin aus und reist an; Businessfotograf für Hamburg, München, Frankfurt, Köln und Düsseldorf. Die Anreise wird im Angebot individuell und pauschal berechnet.
 - [Über Dirk Mathesius](${SITE}/ueber-dirk.html): Profil, Showreel.
 - [Kontakt](${SITE}/info.html): Buchungsanfragen für Shootings.
 `;
@@ -1124,6 +1134,10 @@ ${c.id === "folks" && !IS_FANPAGE ? `
         Auch für Hochzeiten &amp; private Feiern
       </a>
     </p>` : ""}
+${(c.id === "folks" || c.id === "sport") && !IS_FANPAGE ? `
+    <p class="events-link">
+      <a href="/${c.id === "folks" ? "charakterportrait" : "sportfotograf"}-berlin.html">${c.id === "folks" ? "Charakterportrait in Berlin" : "Sportfotograf in Berlin für Marken und Verbände"}</a>
+    </p>` : ""}
 ${c.id === PHOTO_ID && IS_FANPAGE ? `
     <!-- Dezenter Nebenlink zur Vernissage-Idee (DM-4) — bewusst NICHT in der
          Hauptnavigation, nur hier auf der Kollaborations-Seite, wo genau das
@@ -1136,7 +1150,8 @@ ${c.id === PHOTO_ID && IS_FANPAGE ? `
     </p>` : ""}
     <footer>
       <a href="/">Start</a> ·
-      <a href="/info.html">Info</a> ·
+      <a href="/info.html">Info</a> ·${IS_FANPAGE ? "" : `
+      <a href="/einsatzorte.html">Einsatzorte</a> ·`}
       <a href="/impressum.html">Impressum</a> ·
       <a href="/datenschutzerklaerung.html">Datenschutz</a> ·
       <a href="https://www.dirkmathesius.de" target="_blank" rel="noopener">dirkmathesius.de</a>
@@ -1339,7 +1354,8 @@ ${btsFigs}
 
     <footer>
       <a href="/">Start</a> ·
-      <a href="/info.html">Info</a> ·
+      <a href="/info.html">Info</a> ·${IS_FANPAGE ? "" : `
+      <a href="/einsatzorte.html">Einsatzorte</a> ·`}
       <a href="/impressum.html">Impressum</a> ·
       <a href="/datenschutzerklaerung.html">Datenschutz</a> ·
       <a href="https://www.dirkmathesius.de" target="_blank" rel="noopener">dirkmathesius.de</a>
@@ -1464,7 +1480,8 @@ ${body}
     <footer>
       <a href="/">Start</a> ·
       <a href="/ueber-dirk.html">Über Dirk</a> ·
-      <a href="/info.html">Info</a> ·
+      <a href="/info.html">Info</a> ·${IS_FANPAGE ? "" : `
+      <a href="/einsatzorte.html">Einsatzorte</a> ·`}
       <a href="/impressum.html">Impressum</a> ·
       <a href="/datenschutzerklaerung.html">Datenschutz</a>
     </footer>
@@ -2044,6 +2061,28 @@ ${eventsFormHtml}
     body: eventsBody,
   }));
   console.log("✅ hochzeitsfotograf-berlin.html — private B2C-Nebenpositionierung (nur offizielle Domain)");
+}
+
+// --- Städte-Ausbau (Johns Auftrag 21.12.2026): 2 Berlin-Seiten + Businessfotograf-<Stadt> + /einsatzorte.html ---
+// NUR offizielle Domain. Inhalte: scripts/staedte-daten.mjs, Plan: docs/staedte-ausbau.md.
+// Auf der Fanpage werden die Dateien aktiv GELÖSCHT, damit nichts davon über einen
+// Fanpage-Deploy (additiv, kein --delete) auf die falsche Domain wandert.
+if (IS_FANPAGE) {
+  for (const f of ALLE_DATEIEN) rmSync(join(root, "public", f), { force: true });
+} else {
+  const alleBilder = categories.flatMap((c) => c.images);
+  const bild = (datei) => {
+    const b = alleBilder.find((i) => i.src.endsWith("/" + datei) || i.src.endsWith("/ " + datei));
+    if (!b) throw new Error(`Städte-Seiten: Bild nicht im Portfolio: ${datei}`);
+    return b;
+  };
+  for (const seite of baueSeiten({ SITE, E, bild })) {
+    writeFileSync(join(root, "public", seite.file), subPage({
+      canonical: `${SITE}/${seite.file}`, title: seite.title, desc: seite.desc,
+      headLd: seite.headLd, css: STAEDTE_CSS, body: seite.body,
+    }));
+  }
+  console.log(`✅ Städte-Seiten — ${ALLE_DATEIEN.length} Dateien (nur offizielle Domain)`);
 }
 
 // --- vernissage.html (Ausstellungsanfrage für die Kollaborationsserie, NUR FANPAGE) ---

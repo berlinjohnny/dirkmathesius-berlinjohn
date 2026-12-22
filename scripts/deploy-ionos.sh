@@ -26,7 +26,12 @@ fi
 source "$ENV_FILE"
 : "${DM_IONOS_REMOTE_PATH:=/}"
 
-restore() { git checkout -- public/ src/lib/imageJsonLd.ts src/lib/portfolio.ts 2>/dev/null || true; }
+# Die Städte-Seiten (scripts/staedte-daten.mjs) gibt es NUR im official-Lauf und sind nicht
+# eingecheckt: nach dem Lauf löschen, sonst wandern sie über einen Fanpage-Deploy auf die falsche Domain.
+restore() {
+  git checkout -- public/ src/lib/imageJsonLd.ts src/lib/portfolio.ts 2>/dev/null || true
+  rm -f public/businessfotograf-*.html public/charakterportrait-berlin.html public/sportfotograf-berlin.html public/einsatzorte.html
+}
 
 echo "→ 1/4 Generator (SITE_URL = https://www.dirkmathesius.de, Variante official)"
 # SITE_VARIANT MUSS hier explizit stehen. Der Generator liest sonst VITE_SITE_VARIANT
